@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Bootstrap</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+<style>
+        
+        .navbar-black {
+            background-color: #000000;
+        }
+
+       
+        .navbar-brand img {
+            height: 80px; 
+            width: 150px;  
+            object-fit: contain;
+        }
+
+#carouselExampleIndicators .carousel-item img {
+  max-height: 1000px ;  
+  width: auto ;    
+  max-width: 100%;          
+  object-fit: cover;         
+  display: block;
+}
+
+    </style>
+
+
+</head>
+
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark navbar-black mb-4">
+    <a class="navbar-brand" href="#">
+    <img src="ChatGPT Image 11 de ago. de 2025, 09_13_26.png" alt="Ma Boutique">
+</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="sobre.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="aula01.html">Fale Conosco</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="login.html">Crie uma conta ou faça login</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="localização.html">Nossa Localização</a>
+            </li>
+              <li class="nav-item">
+                <a class="nav-link" href="curriculo.html">Trabalhe Conosco</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="sobre.html">Catálogo</a></li>
+    <li class="breadcrumb-item"><a href="aula01.html">Fale Conosco</a></li>
+    <li class="breadcrumb-item"><a href="login.html">Crie uma conta ou faça login</a></li>
+    <li class="breadcrumb-item active" aria-current href="localização.html">Nossa Localização</a></li>
+     <li class="breadcrumb-item"><a href="curriculo.html">Trabalhe Conosco</a></li>
+  </ol>
+</nav>
+
+<!-- ...existing code... -->
+<div class="container my-5">
+  <h2 class="mb-4">Nossa Localização</h2>
+  <div class="row">
+    <div class="col-md-6 mb-4">
+      <img src="loc2.jpeg" alt="Mapa da Loja" class="img-fluid rounded shadow mb-2">
+      <br>
+      <a href="https://www.google.com/maps/place/Shopping+JK+Iguatemi/@-23.591448,-46.692394,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce5758d3548d13:0x89b2eced7816e8c5!8m2!3d-23.591448!4d-46.6898191!16s%2Fm%2F042xcfd?entry=ttu&g_ep=EgoyMDI1MDgxOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-outline-primary">
+        Ver no Google Maps
+      </a>
+    </div>
+    <div class="col-md-6 mb-4">
+      <img src="lugar2.jpeg" alt="Foto da Loja" class="img-fluid rounded shadow">
+    </div>
+  </div>
+  <div class="mt-3">
+    <h5>Endereço:</h5>
+    <p>Av. Pres. Juscelino Kubitschek, 2041 - Vila Olímpia, São Paulo - SP, 04543-011</p>
+    <h5>Horário de Funcionamento:</h5>
+    <p>Segunda a Sábado: 10h às 22h<br>Domingo: 12h às 20h</p>
+
+  </div>
+</div>
+
+<div class="alert alert-primary" role="alert">
+ Frete grátis para todo o Brasil até 20/08! 🎉
+</div>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Bootstrap</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+<style>
+        
+        .navbar-black {
+            background-color: #000000;
+        }
+
+       
+        .navbar-brand img {
+            height: 80px; 
+            width: 150px;  
+            object-fit: contain;
+        }
+
+#carouselExampleIndicators .carousel-item img {
+  max-height: 1000px ;  
+  width: auto ;    
+  max-width: 100%;          
+  object-fit: cover;         
+  display: block;
+}
+
+    </style>
+
+
+</head>
+
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark navbar-black mb-4">
+    <a class="navbar-brand" href="#">
+    <img src="ChatGPT Image 11 de ago. de 2025, 09_13_26.png" alt="Ma Boutique">
+</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="sobre.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="aula01.html">Fale Conosco</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="login.html">Crie uma conta ou faça login</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="localização.html">Nossa Localização</a>
+            </li>
+              <li class="nav-item">
+                <a class="nav-link" href="curriculo.html">Trabalhe Conosco</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+  
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="sobre.html">Catálogo</a></li>
+    <li class="breadcrumb-item"><a href="aula01.html">Fale Conosco</a></li>
+    <li class="breadcrumb-item active" aria current href="login.html">Crie uma conta ou faça login</a></li>
+    <li class="breadcrumb-item"><a href="localização.html">Nossa Localização</a></li>
+     <li class="breadcrumb-item"><a href="curriculo.html">Trabalhe Conosco</a></li>
+  </ol>
+</nav>
+
+<div class="jumbotron">
+  <h1 class="display-4">✨ Faça Login ou Crie uma Conta✨</h1>
+  <p class="lead"> 
+   
+    <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#loginModal">Fazer Login</button>
+    
+    <button type="button" class="btn btn-success" data-toggle="modal" data-target="#cadastroModal">Crie uma Conta</button>
+  </p>
+  <hr class="my-4">
+  <p>Descubra nossa nova coleção e encontre o look perfeito para cada momento.</p>
+  <p class="lead">
+    <a class="btn btn-primary btn-lg" href="#" role="button">Ver Catálogo</a>
+  </p>
+</div>
+
+
+<div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <form>
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Login</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input type="email" class="form-control" id="loginEmail" placeholder="Digite seu email">
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Senha</label>
+            <input type="password" class="form-control" id="loginPassword" placeholder="Digite sua senha">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Entrar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="cadastroModal" tabindex="-1" role="dialog" aria-labelledby="cadastroModalLabel" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <form>
+        <div class="modal-header">
+          <h5 class="modal-title" id="cadastroModalLabel">Cadastro</h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Fechar">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="cadastroNome">Nome</label>
+            <input type="text" class="form-control" id="cadastroNome" placeholder="Digite seu nome">
+          </div>
+          <div class="form-group">
+            <label for="cadastroEmail">Email</label>
+            <input type="email" class="form-control" id="cadastroEmail" placeholder="Digite seu email">
+          </div>
+          <div class="form-group">
+            <label for="cadastroSenha">Senha</label>
+            <input type="password" class="form-control" id="cadastroSenha" placeholder="Crie uma senha">
+          </div>
+          <div class="form-group">
+            <label for="cadastroSenha2">Confirme a Senha</label>
+            <input type="password" class="form-control" id="cadastroSenha2" placeholder="Confirme sua senha">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-success">Cadastrar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<div class="alert alert-primary" role="alert">
+ Frete grátis para todo o Brasil até 20/08! 🎉
+</div>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

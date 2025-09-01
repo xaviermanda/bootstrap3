@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bootstrap - JQuery</title>
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/estilos.css">
+
+
+<style>
+        
+        .navbar-black {
+            background-color: #000000;
+        }
+
+       
+        .navbar-brand img {
+            height: 80px; 
+            width: 150px;  
+            object-fit: contain;
+        }
+    </style>
+
+
+
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-black mb-4">
+    <a class="navbar-brand" href="#">
+    <img src="ChatGPT Image 11 de ago. de 2025, 09_13_26.png" alt="Ma Boutique">
+</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="sobre.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="aula01.html">Fale Conosco</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="login.html">Crie uma conta ou faça login</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="localização.html">Nossa Localização</a>
+            </li>
+              <li class="nav-item">
+                <a class="nav-link" href="curriculo.html">Trabalhe Conosco</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="sobre.html">Catálogo</a></li>
+    <li class="breadcrumb-item active" aria current href="aula01.html">Fale Conosco</a></li>
+    <li class="breadcrumb-item"><a href="login.html">Crie uma conta ou faça login</a></li>
+    <li class="breadcrumb-item"><a href="localização.html">Nossa Localização</a></li>
+     <li class="breadcrumb-item"><a href="curriculo.html">Trabalhe Conosco</a></li>
+  </ol>
+</nav>
+
+     <div class="container my-5">
+  <h2 class="text-center mb-4">Fale Conosco</h2>
+  <p class="text-center mb-5">Tem dúvidas, sugestões ou deseja saber mais sobre nossas coleções? Preencha o formulário abaixo e entraremos em contato!</p>
+
+  <form>
+    <div class="form-group">
+      <label for="nome">Nome</label>
+      <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">E-mail</label>
+      <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail" required>
+    </div>
+
+    <div class="form-group">
+      <label for="assunto">Assunto</label>
+      <input type="text" class="form-control" id="assunto" placeholder="Digite o assunto" required>
+    </div>
+
+    <div class="form-group">
+      <label for="mensagem">Mensagem</label>
+      <textarea class="form-control" id="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-dark btn-lg btn-block">Enviar Mensagem</button>
+  </form>
+</div>
+        </div>
+        <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+        <script src="js/exemplo1.js"></script>
+    </body>
+</html>

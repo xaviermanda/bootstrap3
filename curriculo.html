@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Bootstrap</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+
+<style>
+        
+        .navbar-black {
+            background-color: #000000;
+        }
+
+       
+        .navbar-brand img {
+            height: 80px; 
+            width: 150px;  
+            object-fit: contain;
+        }
+
+#carouselExampleIndicators .carousel-item img {
+  max-height: 1000px ;  
+  width: auto ;    
+  max-width: 100%;          
+  object-fit: cover;         
+  display: block;
+  color: blueviolet;}
+
+
+  .bg-personalizada {
+  background-color: #eca3d4 !important; 
+}
+
+    </style>
+
+
+</head>
+
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark navbar-black mb-4">
+    <a class="navbar-brand" href="#">
+    <img src="ChatGPT Image 11 de ago. de 2025, 09_13_26.png" alt="Ma Boutique">
+</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="sobre.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="aula01.html">Fale Conosco</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="login.html">Crie uma conta ou faça login</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="localização.html">Nossa Localização</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="curriculo.html">Trabalhe Conosco</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+  
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="sobre.html">Catálogo</a></li>
+    <li class="breadcrumb-item"><a href="aula01.html">Fale Conosco</a></li>
+    <li class="breadcrumb-item"><a href="login.html">Crie uma conta ou faça login</a></li>
+    <li class="breadcrumb-item"><a href="localização.html">Nossa Localização</a></li>
+    <li class="breadcrumb-item active" aria current href="curriculo.html">Trabalhe Conosco</a></li>
+  </ol>
+</nav>
+
+ <form>
+     
+      <div class="card mb-4">
+        <div class="card-header bg-personalizada text-white">Informações Pessoais</div>
+        <div class="card-body">
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label for="nome">Nome Completo</label>
+              <input type="text" class="form-control" id="nome" name="nome" required>
+            </div>
+            <div class="form-group col-md-6">
+              <label for="titulo">Título Profissional</label>
+              <input type="text" class="form-control" id="titulo" name="titulo" placeholder="Ex: Desenvolvedor Front-end" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label for="endereco">Endereço</label>
+              <input type="text" class="form-control" id="endereco" name="endereco" required>
+            </div>
+            <div class="form-group col-md-3">
+              <label for="telefone">Telefone</label>
+              <input type="tel" class="form-control" id="telefone" name="telefone" required>
+            </div>
+            <div class="form-group col-md-3">
+              <label for="email">E-mail</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="card mb-4">
+       <div class="card-header bg-personalizada text-white">Formação Acadêmica</div>
+        <div class="card-body">
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label for="curso">Curso</label>
+              <input type="text" class="form-control" id="curso" name="curso" required>
+            </div>
+            <div class="form-group col-md-3">
+              <label for="formacao">Ano de Conclusão</label>
+              <input type="text" class="form-control" id="formacao" name="formacao" required>
+            </div>
+            <div class="form-group col-md-3">
+              <label for="cidadeFormacao">Cidade</label>
+              <input type="text" class="form-control" id="cidadeFormacao" name="cidadeFormacao" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="instituicao">Instituição</label>
+            <input type="text" class="form-control" id="instituicao" name="instituicao" required>
+          </div>
+          <div class="form-group">
+            <label for="descFormacao">Descrição</label>
+            <textarea class="form-control" id="descFormacao" name="descFormacao" rows="2"></textarea>
+          </div>
+        </div>
+      </div>
+
+    
+      <div class="card mb-4">
+        <div class="card-header bg-personalizada text-white">Experiências Profissionais</div>
+        <div class="card-body">
+          <div class="form-row">
+            <div class="form-group col-md-4">
+              <label for="empresa">Empresa</label>
+              <input type="text" class="form-control" id="empresa" name="empresa">
+            </div>
+            <div class="form-group col-md-4">
+              <label for="cargo">Cargo</label>
+              <input type="text" class="form-control" id="cargo" name="cargo">
+            </div>
+            <div class="form-group col-md-2">
+              <label for="anoInicio">Ano Início</label>
+              <input type="text" class="form-control" id="anoInicio" name="anoInicio">
+            </div>
+            <div class="form-group col-md-2">
+              <label for="anoFim">Ano Fim</label>
+              <input type="text" class="form-control" id="anoFim" name="anoFim">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="atividades">Atividades Desenvolvidas</label>
+            <textarea class="form-control" id="atividades" name="atividades" rows="2"></textarea>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="card mb-4">
+        <div class="card-header bg-personalizada text-white">Habilidades Técnicas</div>
+        <div class="card-body">
+          <div class="form-group">
+            <label for="habilidades">Liste suas habilidades técnicas (separe por vírgula)</label>
+            <input type="text" class="form-control" id="habilidades" name="habilidades" placeholder="Ex: HTML, CSS, JavaScript, Bootstrap">
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="card mb-4">
+        <div class="card-header bg-personalizada text-white">Objetivo</div>
+        <div class="card-body">
+          <div class="form-group">
+            <label for="objetivo">Descreva seu objetivo profissional</label>
+            <textarea class="form-control" id="objetivo" name="objetivo" rows="2"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button type="submit" class="btn btn-success btn-lg">Enviar Currículo</button>
+      </div>
+    </form>
+</html>

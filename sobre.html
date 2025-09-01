@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao Bootstrap</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<style>
+        
+        .navbar-black {
+            background-color: #000000;
+        }
+
+       
+        .navbar-brand img {
+            height: 80px; 
+            width: 150px;  
+            object-fit: contain;
+        }
+    </style>
+
+    
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-black mb-4">
+    <a class="navbar-brand" href="#">
+    <img src="ChatGPT Image 11 de ago. de 2025, 09_13_26.png" alt="Ma Boutique">
+</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="sobre.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="aula01.html">Fale Conosco</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="login.html">Crie uma conta ou faça login</a>
+            </li>
+             <li class="nav-item">
+                <a class="nav-link" href="localização.html">Nossa Localização</a>
+            </li>
+              <li class="nav-item">
+                <a class="nav-link" href="curriculo.html">Trabalhe Conosco</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item active" aria-current href="sobre.html">Catálogo</a></li>
+    <li class="breadcrumb-item"><a href="aula01.html">Fale Conosco</a></li>
+    <li class="breadcrumb-item"><a href="login.html">Crie uma conta ou faça login</a></li>
+    <li class="breadcrumb-item"><a href="localização.html">Nossa Localização</a></li>
+     <li class="breadcrumb-item"><a href="curriculo.html">Trabalhe Conosco</a></li>
+  </ol>
+</nav>
+
+    <div class="container">
+  <div class="row">
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="vestido-verde-florido.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">289,99</h5>
+          <p class="card-text">Vestido flowers sur le visage verde</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options1">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options1">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options1">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="vestido-amarelo-florido.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">219,99</h5>
+          <p class="card-text">Vestido flowers sur le visage amarelo</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options2">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options2">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options2">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="vestido-azul-florido.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">259,99</h5>
+          <p class="card-text"> Vestido flowers sur le visage azul</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options3">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options3">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options3">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="vestido-branco-florido.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">239,99</h5>
+          <p class="card-text">Vestido flowers sur le visage branco</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="vestido-roxo-florido.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">249,99</h5>
+          <p class="card-text">Vestido flowers sur le visage roxo</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="bermuda-jeansflorida.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">199,99</h5>
+          <p class="card-text">Bermuda flowers sur le visage jeans</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="blusa-rose-florida.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">79,99</h5>
+          <p class="card-text">Blusa flowers sur le visage rosé</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="camiseta-branca-social.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">119,99</h5>
+          <p class="card-text">Camiseta flowers sur le visage branca</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="cropped-branco.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">79,99</h5>
+          <p class="card-text">Cropped flowers sur le visage roxo</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="cropped-florido.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">79,99</h5>
+          <p class="card-text">Cropped flowers sur le visage florido</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="cropped-roxo.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">79,99</h5>
+          <p class="card-text">Cropped flowers sur le visage roxo</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="cropped-verde.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">79,99</h5>
+          <p class="card-text">Cropped flowers sur le visage verde</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="jaqueta-jeans.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">279,99</h5>
+          <p class="card-text">Jaqueta flowers sur le visage.</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="saia-azul.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">119,99</h5>
+          <p class="card-text">saia flowers sur le visage azul</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="saia-verde-florida.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">119,99</h5>
+          <p class="card-text">saia flowers sur le visage verde</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-3 mb-4">
+      <div class="card h-100">
+        <img class="card-img-top" src="shorts-azul.jpeg" alt="Card image cap">
+        <div class="card-body">
+          <h5 class="card-title">179,99</h5>
+          <p class="card-text">Shorts flowers sur le visage azul</p>
+        </div>
+        <div class="card-footer">
+          <div class="btn-group btn-group-toggle" data-toggle="buttons">
+            <label class="btn" style="background-color: #e83e8c; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-heart" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #fff; color: #000;">
+              <input type="radio" name="options4">
+              <i class="bi bi-bag" style="font-size: 1.2rem;"></i>
+            </label>
+            <label class="btn" style="background-color: #ffc0cb; color: black;">
+              <input type="radio" name="options4">
+              <strong>Compre Agora</strong>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
